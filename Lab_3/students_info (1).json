@@ -1,0 +1,252 @@
+[
+  {
+    "RollNo": "BSDS-01",
+    "Name": "Ali Khan",
+    "Contact": {
+      "City": "Islamabad",
+      "Email": "bsds01@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-02",
+    "Name": "Sara Ahmed",
+    "Contact": {
+      "City": "Lahore",
+      "Email": "bsds02@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": true
+  },
+  {
+    "RollNo": "BSDS-03",
+    "Name": "Bilal Hussain",
+    "Contact": {
+      "City": "Peshawar",
+      "Email": "bsds03@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": true
+  },
+  {
+    "RollNo": "BSDS-04",
+    "Name": "Hina Malik",
+    "Contact": {
+      "City": "Rawalpindi",
+      "Email": "bsds04@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": true
+  },
+  {
+    "RollNo": "BSDS-05",
+    "Name": "Omar Farooq",
+    "Contact": {
+      "City": "Islamabad",
+      "Email": "bsds05@example.edu"
+    },
+    "Enrolled": "03/02/2025",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-06",
+    "Name": "Ayesha Siddiqui",
+    "Contact": {
+      "City": "Islamabad",
+      "Email": "bsds06@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-07",
+    "Name": "Usman Tariq",
+    "Contact": {
+      "City": "Peshawar",
+      "Email": "bsds07@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": true
+  },
+  {
+    "RollNo": "BSDS-08",
+    "Name": "Fatima Noor",
+    "Contact": {
+      "City": "Rawalpindi",
+      "Email": "bsds08@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-09",
+    "Name": "Hamza Raza",
+    "Contact": {
+      "City": "Rawalpindi",
+      "Email": "bsds09@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-10",
+    "Name": "Zainab Ali",
+    "Contact": {
+      "City": "Rawalpindi",
+      "Email": "bsds10@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-11",
+    "Name": "Danish Iqbal",
+    "Contact": {
+      "City": "Murree",
+      "Email": "bsds11@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": true
+  },
+  {
+    "RollNo": "BSDS-12",
+    "Name": "Maryam Shah",
+    "Contact": {
+      "City": "Rawalpindi",
+      "Email": "bsds12@example.edu"
+    },
+    "Enrolled": "03/02/2025",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-13",
+    "Name": "Talha Mehmood",
+    "Contact": {
+      "City": "Islamabad",
+      "Email": "bsds13@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-14",
+    "Name": "Noor Fatima",
+    "Contact": {
+      "City": "Islamabad",
+      "Email": "bsds14@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-15",
+    "Name": "Asad Mirza",
+    "Contact": {
+      "City": "Peshawar",
+      "Email": "bsds15@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": true
+  },
+  {
+    "RollNo": "BSDS-16",
+    "Name": "Iqra Javed",
+    "Contact": {
+      "City": "Murree",
+      "Email": "bsds16@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": true
+  },
+  {
+    "RollNo": "BSDS-17",
+    "Name": "Saad Anwar",
+    "Contact": {
+      "City": "Islamabad",
+      "Email": "bsds17@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-18",
+    "Name": "Laiba Khan",
+    "Contact": {
+      "City": "Islamabad",
+      "Email": "bsds18@example.edu"
+    },
+    "Enrolled": "03/02/2025",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-19",
+    "Name": "Hassan Butt",
+    "Contact": {
+      "City": "Rawalpindi",
+      "Email": "bsds19@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-20",
+    "Name": "Rabia Aslam",
+    "Contact": {
+      "City": "Lahore",
+      "Email": "bsds20@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": true
+  },
+  {
+    "RollNo": "BSDS-21",
+    "Name": "Faisal Qureshi",
+    "Contact": {
+      "City": "Rawalpindi",
+      "Email": "bsds21@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-22",
+    "Name": "Mahnoor Zafar",
+    "Contact": {
+      "City": "Islamabad",
+      "Email": "bsds22@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": false
+  },
+  {
+    "RollNo": "BSDS-23",
+    "Name": "Kamran Yousaf",
+    "Contact": {
+      "City": "Lahore",
+      "Email": "bsds23@example.edu"
+    },
+    "Enrolled": "03/02/2025",
+    "Hostel": true
+  },
+  {
+    "RollNo": "BSDS-24",
+    "Name": "Sana Rauf",
+    "Contact": {
+      "City": "Lahore",
+      "Email": "bsds24@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": true
+  },
+  {
+    "RollNo": "BSDS-25",
+    "Name": "Imran Haider",
+    "Contact": {
+      "City": "Islamabad",
+      "Email": "bsds25@example.edu"
+    },
+    "Enrolled": "02/09/2024",
+    "Hostel": false
+  }
+]
