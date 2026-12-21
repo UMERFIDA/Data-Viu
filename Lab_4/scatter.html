@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>D3 Student Scatter Plot</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f4f6f9;
+        }
+
+        svg {
+            background: white;
+            border: 1px solid #ddd;
+        }
+
+        .A { fill: #e74c3c; opacity: 0.6; }
+        .B { fill: #2196f3; opacity: 0.6; }
+        .C { fill: #2ecc71; opacity: 0.6; }
+
+        .axis { stroke: black; stroke-width: 1.5; }
+        .axis-label { font-size: 14px; font-weight: bold; }
+    </style>
+</head>
+
+<body>
+    <h2>Math vs Python Marks</h2>
+    <svg id="chart" width="600" height="430"></svg>
+
+    <script>
+        const data = [{"Name": "Ali Khan", "x": 162.0, "y": 110.5, "r": 7.4, "Section": "B"}, {"Name": "Sara Ahmed", "x": 211.5, "y": 106.0, "r": 7.06, "Section": "A"}, {"Name": "Bilal Hussain", "x": 130.5, "y": 164.5, "r": 6.1, "Section": "B"}, {"Name": "Hina Malik", "x": 135.0, "y": 187.0, "r": 5.7, "Section": "B"}, {"Name": "Omar Farooq", "x": 202.5, "y": 169.0, "r": 7.659999999999999, "Section": "A"}, {"Name": "Ayesha Siddiqui", "x": 216.0, "y": 173.5, "r": 7.0, "Section": "B"}, {"Name": "Usman Tariq", "x": 189.0, "y": 178.0, "r": 6.9, "Section": "C"}, {"Name": "Fatima Noor", "x": 193.5, "y": 79.0, "r": 8.540000000000001, "Section": "A"}, {"Name": "Hamza Raza", "x": 121.5, "y": 191.5, "r": 5.64, "Section": "B"}, {"Name": "Zainab Ali", "x": 216.0, "y": 196.0, "r": 6.42, "Section": "A"}, {"Name": "Danish Iqbal", "x": 171.0, "y": 88.0, "r": 7.74, "Section": "A"}, {"Name": "Maryam Shah", "x": 121.5, "y": 110.5, "r": 6.720000000000001, "Section": "B"}, {"Name": "Talha Mehmood", "x": 180.0, "y": 106.0, "r": 7.0200000000000005, "Section": "A"}, {"Name": "Noor Fatima", "x": 220.5, "y": 115.0, "r": 7.76, "Section": "B"}, {"Name": "Asad Mirza", "x": 72.0, "y": 214.0, "r": 4.7, "Section": "A"}, {"Name": "Iqra Javed", "x": 144.0, "y": 160.0, "r": 6.4799999999999995, "Section": "B"}, {"Name": "Saad Anwar", "x": 225.0, "y": 74.5, "r": 8.08, "Section": "A"}, {"Name": "Laiba Khan", "x": 256.5, "y": 83.5, "r": 8.959999999999999, "Section": "C"}, {"Name": "Hassan Butt", "x": 216.0, "y": 133.0, "r": 7.88, "Section": "A"}, {"Name": "Rabia Aslam", "x": 315.0, "y": 25.0, "r": 10.0, "Section": "B"}, {"Name": "Faisal Qureshi", "x": 153.0, "y": 178.0, "r": 5.62, "Section": "C"}, {"Name": "Mahnoor Zafar", "x": 153.0, "y": 227.5, "r": 5.88, "Section": "B"}, {"Name": "Kamran Yousaf", "x": 184.5, "y": 299.5, "r": 6.62, "Section": "B"}, {"Name": "Sana Rauf", "x": 162.0, "y": 164.5, "r": 7.08, "Section": "A"}, {"Name": "Imran Haider", "x": 162.0, "y": 83.5, "r": 6.659999999999999, "Section": "B"}];
+
+        var chartCircles = function(data) {
+            var chart = d3.select("#chart");
+
+            var plot = chart.append("g")
+                .attr("transform", "translate(70, 25)");
+
+            // X axis
+            plot.append("line")
+                .attr("x1", 0).attr("y1", 340)
+                .attr("x2", 360).attr("y2", 340)
+                .attr("class", "axis");
+
+            // Y axis
+            plot.append("line")
+                .attr("x1", 0).attr("y1", 0)
+                .attr("x2", 0).attr("y2", 340)
+                .attr("class", "axis");
+
+            // Math label
+            plot.append("text")
+                .attr("x", 180).attr("y", 395)
+                .attr("text-anchor", "middle")
+                .attr("class", "axis-label")
+                .text("Math");
+
+            // Rotated Python label
+            plot.append("text")
+                .attr("transform", "translate(-45,170) rotate(-90)")
+                .attr("text-anchor", "middle")
+                .attr("class", "axis-label")
+                .text("Python");
+
+            // Create circles using D3
+            plot.selectAll("circle")
+                .data(data)
+                .enter()
+                .append("circle")
+                .attr("cx", function(d) { return d.x; })
+                .attr("cy", function(d) { return d.y; })
+                .attr("r", function(d) { return d.r; })
+                .attr("class", function(d) { return d.Section; })
+                .append("title")
+                .text(function(d) {
+                    return d.Name + " | Section " + d.Section +
+                           " | Average: " + (d.r * 10).toFixed(1);
+                });
+        };
+
+        chartCircles(data);
+    </script>
+</body>
+</html>
